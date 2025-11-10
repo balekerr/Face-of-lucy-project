@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js">
+<!--<![endif]-->
+
+<head>
+	<title>Face Of Lucy</title>
+	<meta charset="utf-8">
+	<!--[if IE]>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<![endif]-->
+	<meta name="description" content="">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/animations.css">
+	<link rel="stylesheet" href="css/font-awesome.css">
+	<link rel="stylesheet" href="css/main.css" class="color-switcher-link">
+	<script src="js/vendor/modernizr-custom.js"></script>
+
+	<!--[if lt IE 9]>
+		<script src="js/vendor/html5shiv.min.js"></script>
+		<script src="js/vendor/respond.min.js"></script>
+		<script src="js/vendor/jquery-1.12.4.min.js"></script>
+	<![endif]-->
+
+</head>
+
+<body>
+	<!--[if lt IE 9]>
+		<div class="bg-danger text-center">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/" class="color-main">upgrade your browser</a> to improve your experience.</div>
+	<![endif]-->
+
+	<div class="preloader">
+		<div class="preloader_image pulse"></div>
+	</div>
+
+	<!-- search modal -->
+	<div class="modal" tabindex="-1" role="dialog" aria-labelledby="search_modal" id="search_modal">
+		<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+			<span aria-hidden="true">&times;</span>
+		</button>
+		<div class="widget widget_search">
+			<form method="get" class="searchform search-form" action="/">
+				<div class="form-group">
+					<input type="text" value="" name="search" class="form-control" placeholder="Search keyword" id="modal-search-input">
+				</div>
+				<button type="submit" class=""></button>
+			</form>
+		</div>
+	</div>
+
+	<!-- Unyson messages modal -->
+	<div class="modal fade" tabindex="-1" role="dialog" id="messages_modal">
+		<div class="fw-messages-wrap ls p-normal">
+			<!-- Uncomment this UL with LI to show messages in modal popup to your user: -->
+			<!--
+		<ul class="list-unstyled">
+			<li>Message To User</li>
+		</ul>
+		-->
+
+		</div>
+	</div><!-- eof .modal -->
+
+	<!-- wrappers for visual page editor and boxed version of template -->
+	<div id="canvas">
+		<div id="box_wrapper">
+
+			<!-- template sections -->
+
+
+			<!-- header with two Bootstrap columns - left for logo and right for navigation and includes (search, social icons, additional links and buttons etc -->
+			<header class="page_header ds bottom_mask_add">
+				<div class="container-fluid">
+					<div class="row align-items-center">
+						<div class="col-12 my-0 mx-0 d-flex justify-content-between align-items-center">
+							<a href="./index.html" class="logo">
+								<img src="images/Face of Lucy Logo - Copy.jpg" alt="img" style= "border-radius: 5px;   height: 52px !important; width: 50px !important;">
+							</a>
+						</div>
+						<div class="col-xl-6 col-lg-8 col-md-7 col-1">
+							<div class="nav-wrap">
+
+								<!-- main nav start -->
+								<nav class="top-nav">
+									<ul class="nav sf-menu">
+
+										<li class="active">
+											<a href="index.html">Home</a>
+											
+										</li>
+										<li>
+											<a href="about.html">Pages</a>
+											
+										</li>
+										
+										<li>
+											<a href="models-image.html">Models</a>
+											<ul>
+												<!-- Gallery image only -->
+												<li>
+													
+													
+														<li>
+															<a href="models-image.html">Women</a>
+														</li>
+													
+														<li>
+															<a href="models-image.html">Men</a>
+														</li>
+														<li>
+															<a href="kidsmodel.html">Kids</a>
+														</li>
+														
+													
+												</li>
+												
+												<li>
+													<a href="models-image.html">Personal model page</a>
+												</li>
+												<!-- eof Gallery item -->
+											</ul>
+										</li>
+										<!-- eof Gallery -->
+
+										<!-- contacts -->
+										<li>
+											<a href="contact.html">Contact</a>
+										
+										</li>
+										<!-- eof contacts -->
+
+										<li class="top-includes">
+											<span class="top-includes d-xl-flex">
+												<a href="#">
+													<i class="fa fa-sign-in" aria-hidden="true"></i>
+												</a>
+												<a href="#">
+													<i class="fa fa-user-o" aria-hidden="true"></i>
+												</a>
+												<a href="#">
+													<i class="fa fa-calendar" aria-hidden="true"></i>
+												</a>
+											</span>
+											<span class="header-phone">
+												<span>call us now</span>
+												<span class="phone"><span class="color-main">703</span> 828 7483</span>
+												<!-- <span>24/7 free</span> -->
+											</span>
+										</li>
+									</ul>
+
+
+								</nav>
+								<!-- eof main nav -->
+
+								<!--hidding includes on small devices. They are duplicated in topline-->
+
+							</div>
+						</div>
+						<div class="col-xl-3 col-lg-4 col-md-5 col-11">
+							<div class="top-includes">
+							
+								<span class="header-phone">
+									<span>call us now</span>
+									<span class="phone"><span class="color-main">703</span> 828 7483</span>
+								</span>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- header toggler -->
+				<span class="toggle_menu"><span></span></span>
+			</header>
+
+			<section class="page_title s-parallax bottom_mask_subtract s-overlay ds title-overlay s-py-md-25">
+				<div class="container">
+					<div class="row">
+
+						<div class="fw-divider-space hidden-below-lg mt-160"></div>
+						<div class="fw-divider-space hidden-above-lg mt-100"></div>
+
+						<!-- <div class="col-md-12 text-center">
+							<h1>Our Models</h1>
+						</div> -->
+
+						<div class="fw-divider-space hidden-below-lg mt-160"></div>
+						<div class="fw-divider-space hidden-above-lg mt-100"></div>
+
+					</div>
+				</div>
+			</section>
+
+			<section class="ds gallery-3 s-py-70 s-py-lg-100 s-py-xl-150">
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-12">
+							
+
+
+							<div class="row isotope-wrapper masonry-layout c-gutter-30 c-mb-30" data-filters=".gallery-filters">
+
+								<div class="col-xl-4 col-sm-6 fashion">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="sara.html" class="item-media h-100 w-100 d-block">
+											<img src="images/sara/sara.jpg" alt="img">
+											<div class="media-links"></div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Sara</div>
+												<div class="subtitle">Bee</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'9"</span>
+												</li>
+												<li>
+													<span class="title">weight</span>
+													<span class="data">130</span>
+												</li>
+												
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">brown</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">black</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">4</span>
+												</li>
+												<li>
+													<span class="title">bust</span>
+													<span class="data">32</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">27</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">37</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">9</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-xl-4 col-sm-6 studio session">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="vivi.html" class="item-media h-100 w-100 d-block">
+											<img src="images/vivi/V1.jpg" alt="img">
+											<div class="media-links"></div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Vivia</div>
+												<div class="subtitle">Diep</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'8"</span>
+												</li>
+												<li>
+													<span class="title">weight</span>
+													<span class="data">100lb</span>
+												</li>
+												<li>
+													<span class="title">age</span>
+													<span class="data">21</span>
+												</li>
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">brown</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">black</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">0</span>
+												</li>
+												<li>
+													<span class="title">bust</span>
+													<span class="data">28</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">22</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">32</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">6.5</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-xl-4 col-sm-6 fashion session">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="rania.html" class="item-media h-100 w-100 d-block">
+											<img src="images/rania/Rania12.jpg" alt="img">
+											<div class="media-links">
+												<div class="links-wrap"></div>
+											</div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Rania</div>
+												<div class="subtitle">Youns</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'6"</span>
+												</li>
+												<li>
+													<span class="title">weight</span>
+													<span class="data">120</span>
+												</li>
+												
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">Brown</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">dark brown</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">2</span>
+												</li>
+												<li>
+													<span class="title">bust</span>
+													<span class="data">32</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">26</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">35</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">9</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-xl-4 col-sm-6 studio">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="selam.html" class="item-media h-100 w-100 d-block">
+											<img src="images/selam/selam3.jpg" alt="img">
+											<div class="media-links">
+												<div class="links-wrap"></div>
+											</div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Selamwit</div>
+												<div class="subtitle">Lemma</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'6"</span>
+												</li>
+												<li>
+													<span class="title">weight</span>
+													<span class="data">105lb</span>
+												</li>
+												
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">brown</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">black</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">0-2</span>
+												</li>
+												<li>
+													<span class="title">bust</span>
+													<span class="data">31</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">24</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">32</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">7.5</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-xl-4 col-sm-6 fashion">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="Katherin.html" class="item-media h-100 w-100 d-block">
+											<img src="images/kat/KF.jpg" alt="img">
+											<div class="media-links">
+												<div class="links-wrap"></div>
+											</div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Katherine</div>
+												<div class="subtitle">Fox</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'9"</span>
+												</li>
+												<li>
+													<span class="title">weight</span>
+													<span class="data">128lb</span>
+												</li>
+											
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">blue</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">brown</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">2-4</span>
+												</li>
+												<li>
+													<span class="title">bust</span>
+													<span class="data">32</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">25</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">36</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">9</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+								<div class="col-xl-4 col-sm-6 fashion">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="Cj.html" class="item-media h-100 w-100 d-block">
+											<img src="images/CJpics/cj4.jpg" alt="img">
+											<div class="media-links">
+												<div class="links-wrap"></div>
+											</div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Cynthia</div>
+												<div class="subtitle">Johnson</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'10"</span>
+												</li>
+												<!-- <li>
+													<span class="title">weight</span>
+													<span class="data">128lb</span>
+												</li> -->
+											
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">dark brown</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">brown</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">8-10</span>
+												</li>
+												<li>
+													<span class="title">bust</span>
+													<span class="data">44</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">38</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">45</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">11</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-xl-4 col-sm-6 studio session">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="Maggi.html" class="item-media h-100 w-100 d-block">
+											<img src="images/maggie/maggie.JPG" alt="img">
+											<div class="media-links">
+												<div class="links-wrap"></div>
+											</div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Maggie</div>
+												<div class="subtitle">Willams</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'9"</span>
+												</li>
+												<li>
+													<span class="title">weight</span>
+													<span class="data">110lb</span>
+												</li>
+												
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">blue</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">blond</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">0-2</span>
+												</li>
+												<li>
+													<span class="title">bust</span>
+													<span class="data">34</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">24.5</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">31</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">7.5</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-xl-4 col-sm-6 fashion">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="megan.html" class="item-media h-100 w-100 d-block">
+											<img src="images/megan/Megan4.jpg" alt="img">
+											<div class="media-links">
+												<div class="links-wrap"></div>
+											</div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Megan</div>
+												<div class="subtitle">Elizabeth</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'9"</span>
+												</li>
+												<li>
+													<span class="title">weight</span>
+													<span class="data">125</span>
+												</li>
+												
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">dark brown</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">black</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">0-2</span>
+												</li>
+												<li>
+													<span class="title">bust</span>
+													<span class="data">34A</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">26</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">35</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">9.5</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-xl-4 col-sm-6 studio session">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="romula.html" class="item-media h-100 w-100 d-block">
+											<img src="images/romula/Romula2.jpg" alt="img">
+											<div class="media-links">
+												<div class="links-wrap"></div>
+											</div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Romula</div>
+												<div class="subtitle">Hathorne</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'8"</span>
+												</li>
+												<li>
+													<span class="title">weight</span>
+													<span class="data">120</span>
+												</li>
+												
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">light brown</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">brown</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">2</span>
+												</li>
+												<li>
+													<span class="title">bust</span>
+													<span class="data">31</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">25</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">36</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">9</span>
+												</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+
+								<div class="col-xl-4 col-sm-6 fashion session">
+									<div class="vertical-item item-gallery content-absolute text-center ds">
+										<a href="romina.html" class="item-media h-100 w-100 d-block">
+											<img src="images/modelRomaina/romi2.jpg" alt="img">
+											<div class="media-links">
+												<div class="links-wrap"></div>
+											</div>
+										</a>
+										<div class="item-content">
+											<div class="item-title">
+												<div class="title">Romina</div>
+												<div class="subtitle">Lopez</div>
+											</div>
+											<ul class="model-data">
+												<li>
+													<span class="title">height</span>
+													<span class="data">5'8"</span>
+												</li>
+												<li>
+													<span class="title">weight</span>
+													<span class="data">99lb</span>
+												</li>
+												<li>
+													<span class="title">eyes</span>
+													<span class="data">brown</span>
+												</li>
+												<li>
+													<span class="title">hair</span>
+													<span class="data">blond</span>
+												</li>
+												<li>
+													<span class="title">dress</span>
+													<span class="data">0</span>
+												</li> 
+												<li>
+													<span class="title">bust</span>
+													<span class="data">32DD</span>
+												</li>
+												<li>
+													<span class="title">waist</span>
+													<span class="data">24 inch</span>
+												</li>
+												<li>
+													<span class="title">hips</span>
+													<span class="data">31</span>
+												</li>
+												<li>
+													<span class="title">shoe</span>
+													<span class="data">7.5</span>
+												</li>
+											</ul>
+										</div>
+									</div>	
+
+								
+							</div>
+							<!-- .isotope-wrapper-->
+
+							<!-- <div class="row">
+								<div class="fw-divider-space mt-20"></div>
+								<div class="col-sm-12 d-flex justify-content-center">
+									<nav class="navigation pagination mt-0" role="navigation">
+										<h2 class="screen-reader-text">Posts navigation</h2>
+										<div class="nav-links">
+											<a class="prev page-numbers" href="#">
+												<i class="fa fa-chevron-left"></i>
+												<span class="screen-reader-text">Previous page</span>
+											</a>
+											<a class="page-numbers" href="#">
+												<span class="meta-nav screen-reader-text">Page </span>
+												1
+											</a>
+											<span class="page-numbers current">
+												<span class="meta-nav screen-reader-text">Page </span>
+												2
+											</span>
+											<a class="page-numbers" href="#">
+												<span class="meta-nav screen-reader-text">Page </span>
+												3
+											</a>
+											<a class="page-numbers" href="#">
+												<span class="meta-nav screen-reader-text">Page </span>
+												...
+											</a>
+											<a class="page-numbers" href="#">
+												<span class="meta-nav screen-reader-text">Page </span>
+												12
+											</a>
+											<a class="next page-numbers" href="#">
+												<span class="screen-reader-text">Next page</span>
+												<i class="fa fa-chevron-right"></i>
+											</a>
+										</div>
+									</nav>
+								</div>
+							</div> -->
+
+						</div>
+
+					</div>
+
+				</div>
+				<div class="fw-divider-space hidden-below-lg mt-50"></div>
+				<div class="fw-divider-space hidden-xs hidden-above-lg mt-30"></div>
+			</section>
+
+			<footer class="page_footer ds top_mask_add s-pb-10 s-pt-70 s-pb-md-40 s-pt-md-85 s-pb-xl-140 s-pt-xl-145">
+				<!-- <div class="container"> -->
+					<div class="row">
+						<div class="divider-20 d-none d-xl-block"></div>
+
+						<div class="col-12 text-center animate" data-animation="fadeInUp">
+
+							<div class="widget widget_social_buttons">
+								<a href="https://www.facebook.com/profile.php?id=100018580813354" class="fa fa-facebook color-bg-icon rounded" title="facebook"></a>
+								<a href="https://www.instagram.com/faceoflucymodelingagency/" class="fa fa-instagram color-bg-icon rounded" title="instagram"></a>
+								
+							</div>
+
+
+							<div class="widget copyright">
+								<p>&copy; Copyright <span class="copyright_year">2023</span> All Rights Reserved</p>
+							</div>
+						</div>
+
+					</div>
+				<!-- </div> -->
+			</footer>
+
+
+		</div><!-- eof #box_wrapper -->
+	</div><!-- eof #canvas -->
+
+
+	<script src="js/compressed.js"></script>
+	<script src="js/main.js"></script>
+
+
+</body>
+
+</html>

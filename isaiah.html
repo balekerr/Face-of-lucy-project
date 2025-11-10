@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js">
+<!--<![endif]-->
+
+<head>
+	<title>Face Of Lucy</title>
+	<meta charset="utf-8">
+	<!--[if IE]>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<![endif]-->
+	<meta name="description" content="">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/animations.css">
+	<link rel="stylesheet" href="css/font-awesome.css">
+	<link rel="stylesheet" href="css/main.css" class="color-switcher-link">
+	<script src="js/vendor/modernizr-custom.js"></script>
+
+	<!--[if lt IE 9]>
+		<script src="js/vendor/html5shiv.min.js"></script>
+		<script src="js/vendor/respond.min.js"></script>
+		<script src="js/vendor/jquery-1.12.4.min.js"></script>
+	<![endif]-->
+
+</head>
+
+<body>
+	<!--[if lt IE 9]>
+		<div class="bg-danger text-center">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/" class="color-main">upgrade your browser</a> to improve your experience.</div>
+	<![endif]-->
+
+	<div class="preloader">
+		<div class="preloader_image pulse"></div>
+	</div>
+
+	<!-- search modal -->
+	<div class="modal" tabindex="-1" role="dialog" aria-labelledby="search_modal" id="search_modal">
+		<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+			<span aria-hidden="true">&times;</span>
+		</button>
+		<div class="widget widget_search">
+			<form method="get" class="searchform search-form" action="/">
+				<div class="form-group">
+					<input type="text" value="" name="search" class="form-control" placeholder="Search keyword" id="modal-search-input">
+				</div>
+				<button type="submit" class=""></button>
+			</form>
+		</div>
+	</div>
+
+	<!-- Unyson messages modal -->
+	<div class="modal fade" tabindex="-1" role="dialog" id="messages_modal">
+		<div class="fw-messages-wrap ls p-normal">
+			<!-- Uncomment this UL with LI to show messages in modal popup to your user: -->
+			<!--
+		<ul class="list-unstyled">
+			<li>Message To User</li>
+		</ul>
+		-->
+
+		</div>
+	</div><!-- eof .modal -->
+
+	<!-- wrappers for visual page editor and boxed version of template -->
+	<div id="canvas">
+		<div id="box_wrapper">
+
+			<!-- template sections -->
+
+
+			<!-- header with two Bootstrap columns - left for logo and right for navigation and includes (search, social icons, additional links and buttons etc -->
+			<header class="page_header ds bottom_mask_add">
+				<div class="container-fluid">
+					<div class="row align-items-center">
+						<div class="col-xl-3 col-lg-4 col-md-5 col-11">
+							<a href="./index.html" class="logo">
+								<img src="images/Face of Lucy Logo - Copy.jpg" alt="img" style= "border-radius: 5px;   height: 52px !important; width: 50px !important;">
+							</a>
+						</div>
+						<div class="col-xl-6 col-lg-8 col-md-7 col-1">
+							<div class="nav-wrap">
+
+								<!-- main nav start -->
+								<nav class="top-nav">
+									<ul class="nav sf-menu">
+
+										<li class="active">
+											<a href="index.html">Home</a>
+										
+										</li>
+
+				
+
+										<li>
+											<a href="about.html">Pages</a>
+											
+										<li>
+											<a href="contact.html">Contact</a>
+											
+										</li>
+										<!-- eof contacts -->
+
+										<li class="top-includes">
+											
+											<span class="header-phone">
+												<span>call us now</span>
+												<span class="phone"><span class="color-main">703</span> 828 7483</span>
+												<!-- <span>24/7 free</span> -->
+											</span>
+										</li>
+									</ul>
+
+
+								</nav>
+								<!-- eof main nav -->
+
+								<!--hidding includes on small devices. They are duplicated in topline-->
+
+							</div>
+						</div>
+						<div class="col-xl-3 col-lg-4 col-md-5 col-11">
+							<div class="top-includes">
+								<!-- <ul class="top-includes d-none d-xl-flex">
+									<li>
+										<a href="#">
+											<i class="fa fa-sign-in" aria-hidden="true"></i>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<i class="fa fa-user-o" aria-hidden="true"></i>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<i class="fa fa-calendar" aria-hidden="true"></i>
+										</a>
+									</li>
+								</ul> -->
+								<span class="header-phone">
+									<span>call us now</span>
+									<span class="phone"><span class="color-main">703</span> 828 7483</span>
+									<!-- <span>24/7 free</span> -->
+								</span>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- header toggler -->
+				<span class="toggle_menu"><span></span></span>
+			</header>
+
+			<section class="page_title s-parallax bottom_mask_subtract s-overlay ds title-overlay s-py-md-25">
+				<div class="container">
+					<div class="row">
+
+						<div class="fw-divider-space hidden-below-lg mt-160"></div>
+						<div class="fw-divider-space hidden-above-lg mt-100"></div>
+
+
+						<div class="fw-divider-space hidden-below-lg mt-160"></div>
+						<div class="fw-divider-space hidden-above-lg mt-100"></div>
+
+					</div>
+				</div>
+			</section>
+
+
+			<section class="ds single-model s-pt-70 s-pb-40 s-pb-sm-70 s-py-lg-100 s-py-xl-150 c-mb-30 c-gutter-50">
+				<div class="container">
+					<div class="row">
+						<div class="col-xs-12 col-lg-6">
+
+							<div class="vertical-item content-padding item-gallery">
+								<div class="model border-rad-5">
+									<div class="model-images">
+										<div class="model-figure">
+											<div data-thumb="images/gellery_rectengular/rec_model_1.jpg">
+												<a href="images/isam/isa5.jpg">
+													<img src="images/isam/isa6.jpg" alt="img" data-caption="" data-large_image_width="555" data-large_image_height="555">
+												</a>
+											</div>
+											<div data-thumb="images/gellery_rectengular/rec_model_2.jpg">
+												<a href="images/isam/isam1.jpg">
+													<img src="images/isam/isam2.jpg" alt="img" data-caption="" data-large_image_width="555" data-large_image_height="555">
+												</a>
+											</div>
+										
+										</div>
+									</div>
+
+									<div class="item-content">
+										<ul class="model-data">
+											<li>
+												<span class="title">height</span>
+												<span class="data">5'6"</span>
+											</li>
+											<li>
+												<span class="title">weight</span>
+												<span class="data">120</span>
+											</li>
+											<!-- <li>
+												<span class="title">age</span>
+												<span class="data">21</span>
+											</li> -->
+											<li>
+												<span class="title">eyes</span>
+												<span class="data">brown</span>
+											</li>
+											<li>
+												<span class="title">hair</span>
+												<span class="data">black</span>
+											</li>
+											<li>
+												<span class="title">dress</span>
+												<span class="data">2</span>
+											</li>
+											<li>
+												<span class="title">bust</span>
+												<span class="data">78</span>
+											</li>
+											<li>
+												<span class="title">waist</span>
+												<span class="data">26</span>
+											</li>
+											<li>
+												<span class="title">hips</span>
+												<span class="data">35</span>
+											</li>
+											<li>
+												<span class="title">shoe</span>
+												<span class="data">9</span>
+											</li>
+										</ul>
+									</div>
+
+									<div class="model-slider-thumbs">
+										<ul class="slides">
+											<li>
+												<img src="images/isam/isam1.jpg" alt="img" width="95" height="95">
+											</li>
+											<li>
+												<img src="images/isam/isa5.jpg" alt="img" width="95" height="95">
+											</li>
+											<li>
+												<img src="images/isam/isam2.jpg" alt="img" width="95" height="95">
+											</li>
+											<li>
+												<img src="images/isam/isa6.jpg" alt="img" width="95" height="95">
+											</li> 
+											
+										</ul>
+									</div>
+
+									<div class="custom-navigation">
+										<a href="max.html" class="flex-prev">Prev</a>
+										<div class="custom-controls-container"></div>
+										<a href="vivi.html" class="flex-next">Next</a>
+									</div>
+                                    <div class="modelpersonalpagebutton">
+                                        <div>
+                                            <button onclick="window.location.href='max.html'">Previous</button>
+                                        </div>
+                                        <div>
+                                            <button onclick="window.location.href='vivi.html'">Next Page</button>
+                                        </div>
+                                    </div>
+                                    
+
+									<div class="fw-divider-space hidden-below-md mt-35"></div>
+									<ul class="feature-list text-center">
+										<li>
+											<p>Fairfax counity, Virgina, USA </p>
+										</li>
+										<li>
+											<a href="#">connect@faceoflucy.com</a>
+										</li>
+										<li>
+											703-828-7483
+										</li>
+									</ul>
+								</div>
+							</div>
+
+						</div>
+
+						<div class="col-xs-12 col-lg-6">
+							<h2 class="entry-title">Isaiah</h2>
+							<div class="fw-divider-space hidden-below-lg mt--10"></div>
+							<p>
+								A Fashion and Runway Model bringing 3 years of experience in
+advertising, promotional modeling and high fashion work. Takes direction
+from designers and maintain composure in high-pressure environments.
+<br>
+Mainline Models | Philadelphia, PA
+10/2021 - Current 
+Attended casting calls, fittings, shows and
+shoots.
+Upheld high standards of professionalism in
+high-stress environments.
+Increased social media presence to promote
+specific brands and products.
+Arrived early for shoots to give extra time for
+hair, makeup and styling.
+Worked successfully with diverse group of
+coworkers to accomplish goals and address
+issues related to our products and services.
+Worked closely with team members to deliver
+project requirements, develop solutions and
+meet deadlines.
+Juggled multiple projects and tasks to ensure
+high quality and timely delivery.
+<br>
+Runway Model
+Modeling | Richmond, VA
+07/2019 - Current 
+RVAFW (2021, 2022)
+DCFW (2022)
+Stanlion (2022)
+Foster Beauty Fashion Show (2022)
+<br>
+Freelance Model
+Modeling | Richmond, VA
+07/2019 - Current
+Published in various local magazines
+commercial advertising
+independent films
+TV presence
+							</p>
+							
+							<h4 class="pt-10">Contact Model</h4>
+							<form class="pt-10" method="post" action="./">
+								<div class="form-group">
+									<input title="name" name="name" type="text" class="form-control" placeholder="full name">
+								</div>
+								<div class="form-group">
+									<input title="phone" name="phone" type="tel" class="form-control" placeholder="phone number">
+								</div>
+								<div class="form-group">
+									<input title="email" name="email" type="email" class="form-control" placeholder="email address">
+								</div>
+								<div class="form-group">
+									<textarea title="message" name="message" cols="30" rows="5" placeholder="your message"></textarea>
+									<button type="submit" class="btn-submit"><i class="fa fa-paper-plane" aria-hidden="true"></i></button>
+								</div>
+							</form>
+						</div>
+					</div>
+
+				</div>
+				<div class="fw-divider-space hidden-below-lg mt-25"></div>
+				<div class="fw-divider-space hidden-xs hidden-above-lg mt-30"></div>
+			</section>
+
+			
+
+			<footer class="page_footer ds top_mask_add s-pb-10 s-pt-70 s-pb-md-40 s-pt-md-85 s-pb-xl-140 s-pt-xl-145">
+				<!-- <div class="container"> -->
+					<div class="row">
+						<div class="divider-20 d-none d-xl-block"></div>
+
+						<div class="col-12 text-center animate" data-animation="fadeInUp">
+
+							<div class="widget widget_social_buttons">
+								<a href="https://www.facebook.com/profile.php?id=100018580813354" class="fa fa-facebook color-bg-icon rounded" title="facebook"></a>
+								<a href="https://www.instagram.com/faceoflucymodelingagency/" class="fa fa-instagram color-bg-icon rounded" title="instagram"></a>
+								
+							</div>
+
+
+							<div class="widget copyright">
+								<p>&copy; Copyright <span class="copyright_year">2023</span> All Rights Reserved</p>
+							</div>
+						</div>
+
+					</div>
+				<!-- </div> -->
+			</footer>
+
+
+
+
+		</div><!-- eof #box_wrapper -->
+	</div><!-- eof #canvas -->
+
+
+	<script src="js/compressed.js"></script>
+	<script src="js/main.js"></script>
+
+
+</body>
+
+</html>
